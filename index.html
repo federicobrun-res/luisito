@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Club Luisito | Pastas Frescas con Beneficios Exclusivos</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <header id="top" class="hero">
+        <div class="container">
+            <img src="PastasLuisitoLogo.png" alt="Logo Pastas Luisito" class="logo-img">
+            
+            <h2>Unite al Club Luisito. Sabores exclusivos, beneficios únicos.</h2>
+            <p>Registrate y accedé a descuentos y promociones especiales en tus pastas frescas favoritas, que rotan cada mes.</p>
+            <a href="#registro" class="btn btn-primary">Quiero unirme al club</a>
+        </div>
+    </header>
+
+    <section class="how-it-works">
+        <div class="container">
+            <h3>¿Cómo funciona? Es muy simple.</h3>
+            <div class="steps">
+                <div class="step">
+                    <span class="icon">1</span>
+                    <h4>Registrate gratis</h4>
+                    <p>Completá el formulario con tus datos para empezar a ser parte del Club.</p>
+                </div>
+                <div class="step">
+                    <span class="icon">2</span>
+                    <h4>Disfrutá los beneficios</h4>
+                    <p>Con cada compra, decí tu **DNI en caja** para acceder a los descuentos exclusivos del mes.</p>
+                </div>
+                <div class="step">
+                    <span class="icon">3</span>
+                    <h4>Viví la experiencia Luisito</h4>
+                    <p>Recibí promos exclusivas por email, invitaciones a eventos y sorpresas en tu cumpleaños.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="monthly-benefit">
+        <div class="container">
+            <h3>El descuento del mes te espera.</h3>
+            <div class="benefit-card">
+                <h4>¡Exclusivo Septiembre!</h4>
+                <h2>15% OFF en nuestra línea de **Salsas Artesanales**</h2>
+                <p>Pomodoro, Bolognesa, Pesto... ¡Todas con 15% de descuento! Válido hasta el 30/09.</p>
+                <img src="salsas_artesanales_ejemplo.jpg" alt="Salsas Artesanales en promoción" class="benefit-img">
+            </div>
+            <p class="expiry-text">¡No te lo pierdas! El beneficio cambia el primer día del mes que viene.</p>
+            <a href="#registro" class="btn btn-secondary">Quiero aprovechar esta promo</a>
+        </div>
+    </section>
+
+    <section id="registro" class="registration-form">
+        <div class="container">
+            <h3>¡Empezá a disfrutar los beneficios ahora!</h3>
+            <form action="tu_script_de_procesamiento.php" method="POST">
+                <div class="form-group">
+                    <label for="nombre">Nombre *</label>
+                    <input type="text" id="nombre" name="nombre" required>
+                </div>
+                <div class="form-group">
+                    <label for="apellido">Apellido *</label>
+                    <input type="text" id="apellido" name="apellido" required>
+                </div>
+                <div class="form-group">
+                    <label for="celular">Número de Celular *</label>
+                    <input type="tel" id="celular" name="celular" placeholder="Ej: 11 1234 5678" required>
+                </div>
+                <div class="form-group">
+                    <label for="email">Correo Electrónico *</label>
+                    <input type="email" id="email" name="email" required>
+                </div>
+                <div class="form-group">
+                    <label for="dni">DNI (Para cargar tus beneficios) *</label>
+                    <input type="number" id="dni" name="dni" required>
+                </div>
+                
+                <hr> <div class="form-group">
+                    <label for="direccion">Dirección (Opcional)</label>
+                    <input type="text" id="direccion" name="direccion" placeholder="Calle, número, piso/depto">
+                </div>
+                <div class="form-group">
+                    <label for="nacimiento">Fecha de Nacimiento (Opcional)</label>
+                    <input type="date" id="nacimiento" name="nacimiento">
+                </div>
+
+                <div class="form-group checkbox-group">
+                    <input type="checkbox" id="terms" name="terms" required>
+                    <label for="terms">Acepto los <a href="#">términos y condiciones</a> y las políticas de privacidad del **Club Luisito**.</label>
+                </div>
+                
+                <button type="submit" class="btn btn-primary">Unirme al Club</button>
+            </form>
+
+            <div class="return-link">
+                <p>¿Preferís seguir explorando los beneficios?</p>
+                <a href="#top" class="link-back">Volver al inicio</a>
+            </div>
+            
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2024 Pastas Luisito. | <a href="#">Términos y Condiciones</a></p>
+            <div class="social-links">
+                <a href="#" target="_blank">Facebook</a> |
+                <a href="#" target="_blank">Instagram</a>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
